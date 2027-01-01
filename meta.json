@@ -2,7 +2,7 @@
   "$schema": "https://dl.viam.dev/module.schema.json",
   "module_id": "bravegoldenautomaton:palletizer-102",
   "visibility": "private",
-  "url": "",
+  "url": "https://github.com/p-sun/palletizer-102.git",
   "description": "Palletizer that moves stacks boxes.",
   "markdown_link": "README.md",
   "entrypoint": "dist/main",
